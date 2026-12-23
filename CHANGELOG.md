@@ -1,6 +1,7 @@
 ## [Unreleased]
 
 ### Fixed
+- Upgraded `bcpkix-jdk18on` from `1.85` to `1.87`. [SDKS-5809]
 - Fixed an issue where the push mechanism's `resourceId` was lost when persisted through `StorageClient`, and exposed `Mechanism.getResourceId()` as public API. [SDKS-5540]
 
 ## [4.8.7]
